@@ -65,7 +65,6 @@ _Public repositories I created or pushed to during the last 24 hours, across Git
 | Project | Activity in the last 24 hours |
 | :-- | :-- |
 | [**crukx**](https://github.com/Crukx-dev/crukx) | Crukx developer platform: durable AI workflows — measure, preserve, reuse AI computation · `TypeScript`<br /><sub>activity Dec 2026</sub> |
-| [**GeoMind**](https://github.com/VarunGore36/GeoMind) | AI-powered geospatial intelligence API that converts satellite imagery and geographic datasets into structured, actionable intelligence. · `Python`<br /><sub>activity Dec 2026</sub> |
 <!-- RECENT_REPOS:END -->
 
 ```text

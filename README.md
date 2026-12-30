@@ -62,7 +62,9 @@ I build dependable systems for consequential work: infrastructure that is fast u
 _Public repositories I created or pushed to during the last 24 hours, across GitHub._
 
 <!-- RECENT_REPOS:START -->
-_No public repositories created or pushed to in the last 24 hours._
+| Project | Activity in the last 24 hours |
+| :-- | :-- |
+| [**berry-mappemonde-voice-ai**](https://github.com/Berry-Mappemonde/berry-mappemonde-voice-ai) | Berry-Mappemonde Voice AI — "Captain speaking": a callable voice agent that narrates the sailing expedition live (Twilio Voice AI Hackathon) · `Python`<br /><sub>activity Dec 2026</sub> |
 <!-- RECENT_REPOS:END -->
 
 ```text
